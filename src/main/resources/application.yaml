@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: inventory_service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventory_db
+    password: 1234
+    username: postgres
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8082
